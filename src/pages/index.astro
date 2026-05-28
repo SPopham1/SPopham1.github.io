@@ -74,6 +74,158 @@ const projects = [
     priority: "High",
   },
 ];
+
+const year2Modules = [
+  {
+    name: "Visual Computing",
+    breakdown: [
+      {
+        name: "CW1: Convolution & Filtering",
+        weight: 6,
+        status: "earned",
+        label: "6% Earned",
+      },
+      {
+        name: "CW2: Bezier Curves",
+        weight: 6,
+        status: "earned",
+        label: "6% Earned",
+      },
+      {
+        name: "CW3: Teapot Rendering",
+        weight: 7,
+        status: "earned",
+        label: "7% Earned",
+      },
+      {
+        name: "CW4: Image Matching & Stiching",
+        weight: 6,
+        status: "earned",
+        label: "6% Earned",
+      },
+      {
+        name: "Final Examination",
+        weight: 75,
+        status: "pending",
+        label: "75% Pending",
+      },
+    ],
+  },
+  {
+    name: "Algorithms & Complexity",
+    breakdown: [
+      {
+        name: "Multiple Choice Quiz",
+        weight: 25,
+        status: "earned",
+        label: "25% Earned",
+      },
+      {
+        name: "Final Examination",
+        weight: 75,
+        status: "pending",
+        label: "75% Pending",
+      },
+    ],
+  },
+  {
+    name: "Machine Learning",
+    breakdown: [
+      {
+        name: "CW1: Regression Experiments",
+        weight: 10,
+        status: "earned",
+        label: "10% Earned",
+      },
+      {
+        name: "CW2: Deep Learning for Demand Prediction",
+        weight: 12,
+        status: "earned",
+        label: "12% Earned",
+      },
+      {
+        name: "Final Examination",
+        weight: 75,
+        status: "pending",
+        label: "75% Pending",
+      },
+    ],
+  },
+  {
+    name: "Cybersecurity",
+    breakdown: [
+      {
+        name: "Part A+B: Site Collection & Analysis",
+        weight: 40,
+        status: "earned",
+        label: "34% Earned",
+      },
+      {
+        name: "Part C: Group Site Analysis",
+        weight: 20,
+        status: "pending",
+        label: "20% Pending",
+      },
+      {
+        name: "Final Examination",
+        weight: 40,
+        status: "pending",
+        label: "60% Pending",
+      },
+    ],
+  },
+  {
+    name: "HCI 1",
+    breakdown: [
+      {
+        name: "Group AR Design Report",
+        weight: 75,
+        status: "earned",
+        label: "75% Earned",
+      },
+    ],
+  },
+  {
+    name: "Software Engineering",
+    breakdown: [
+      {
+        name: "D1-A: Project Proposal",
+        weight: 25,
+        status: "earned",
+        label: "15% Earned",
+      },
+      {
+        name: "D1-B: Requirements & Design Specification",
+        weight: 25,
+        status: "earned",
+        label: "19% Earned",
+      },
+      {
+        name: "D2: Group Presentation",
+        weight: 25,
+        status: "earned",
+        label: "19% Earned",
+      },
+      {
+        name: "D3: Analytic & Empirical Evaluation",
+        weight: 25,
+        status: "pending",
+        label: "25% Pending",
+      },
+    ],
+  },
+  {
+    name: "Advanced Programming",
+    breakdown: [
+      {
+        name: "Final Examination",
+        weight: 62,
+        status: "lost",
+        label: "62% Lost",
+      },
+    ],
+  },
+];
 ---
 
 <Layout title="Sam Popham | Portfolio" projects={projects}>
@@ -88,7 +240,7 @@ const projects = [
   </header>
 
   <section
-    class="w-[calc(100%-40px)] max-w-none mx-auto my-10 px-7 py-8 bg-white/70 dark:bg-slate-800/65 backdrop-blur-[18px] rounded-2xl border border-white/35 dark:border-white/8 shadow-lg relative z-10"
+    class="w-[calc(100%-40px)] max-w-none mx-auto my-4 px-7 py-8 bg-white/70 dark:bg-slate-800/65 backdrop-blur-[18px] rounded-2xl border border-white/35 dark:border-white/8 shadow-lg relative z-10"
   >
     <h2
       class="text-3xl font-bold tracking-tight border-b-2 border-gray-200 dark:border-gray-700 pb-2 mb-8"
@@ -117,7 +269,7 @@ const projects = [
 
   <section
     id="education"
-    class="w-[calc(100%-40px)] max-w-none mx-auto my-10 px-7 py-8 bg-white/70 dark:bg-slate-800/65 backdrop-blur-[18px] rounded-2xl border border-white/35 dark:border-white/8 shadow-lg relative z-10"
+    class="w-[calc(100%-40px)] max-w-none mx-auto my-4 px-7 py-8 bg-white/70 dark:bg-slate-800/65 backdrop-blur-[18px] rounded-2xl border border-white/35 dark:border-white/8 shadow-lg relative z-10"
   >
     <h2
       class="text-3xl font-bold tracking-tight border-b-2 border-gray-200 dark:border-gray-700 pb-2 mb-8"
@@ -161,14 +313,24 @@ const projects = [
               <span class="font-medium text-gray-800 dark:text-gray-200"
                 >Visual Computing</span
               >
-              <span class="text-xs text-gray-500 dark:text-gray-400">
-                25% Locked In (100% CW Avg) • <span class="italic text-blue-500"
-                  >75% Exam Pending</span
-                >
-              </span>
             </div>
-            <div class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700">
-              <div class="h-2 rounded bg-green-500 w-[25%]"></div>
+            <div
+              class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700 flex overflow-hidden"
+            >
+              <div class="h-full bg-green-500 w-[25%]"></div>
+              <div
+                class="h-full w-[75%] animate-pulse bg-[linear-gradient(45deg,#eab308_25%,#1e293b_25%,#1e293b_50%,#eab308_50%,#eab308_75%,#1e293b_75%,#1e293b)] bg-[length:15px_15px]"
+              >
+              </div>
+            </div>
+            <div class="flex w-full text-[10px] font-semibold mt-1 select-none">
+              <span class="w-[25%] text-left text-green-600 dark:text-green-400"
+                >25% Earned</span
+              >
+              <span
+                class="w-[75%] text-center text-amber-600 dark:text-amber-400"
+                >75% Pending</span
+              >
             </div>
           </div>
 
@@ -177,14 +339,24 @@ const projects = [
               <span class="font-medium text-gray-800 dark:text-gray-200"
                 >Algorithms & Complexity</span
               >
-              <span class="text-xs text-gray-500 dark:text-gray-400">
-                25% Locked In (100% CW) • <span class="italic text-blue-500"
-                  >75% Exam Pending</span
-                >
-              </span>
             </div>
-            <div class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700">
-              <div class="h-2 rounded bg-green-500 w-[25%]"></div>
+            <div
+              class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700 flex overflow-hidden"
+            >
+              <div class="h-full bg-green-500 w-[25%]"></div>
+              <div
+                class="h-full w-[75%] animate-pulse bg-[linear-gradient(45deg,#eab308_25%,#1e293b_25%,#1e293b_50%,#eab308_50%,#eab308_75%,#1e293b_75%,#1e293b)] bg-[length:15px_15px]"
+              >
+              </div>
+            </div>
+            <div class="flex w-full text-[10px] font-semibold mt-1 select-none">
+              <span class="w-[25%] text-left text-green-600 dark:text-green-400"
+                >25% Earned</span
+              >
+              <span
+                class="w-[75%] text-center text-amber-600 dark:text-amber-400"
+                >75% Pending</span
+              >
             </div>
           </div>
 
@@ -193,14 +365,28 @@ const projects = [
               <span class="font-medium text-gray-800 dark:text-gray-200"
                 >Machine Learning</span
               >
-              <span class="text-xs text-gray-500 dark:text-gray-400">
-                22% Locked In (89% CW Avg) • <span class="italic text-blue-500"
-                  >75% Exam Pending</span
-                >
-              </span>
             </div>
-            <div class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700">
-              <div class="h-2 rounded bg-green-500 w-[22%]"></div>
+            <div
+              class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700 flex overflow-hidden"
+            >
+              <div class="h-full bg-green-500 w-[22%]"></div>
+              <div class="h-full bg-red-500 w-[3%]"></div>
+              <div
+                class="h-full w-[75%] animate-pulse bg-[linear-gradient(45deg,#eab308_25%,#1e293b_25%,#1e293b_50%,#eab308_50%,#eab308_75%,#1e293b_75%,#1e293b)] bg-[length:15px_15px]"
+              >
+              </div>
+            </div>
+            <div class="flex w-full text-[10px] font-semibold mt-1 select-none">
+              <span class="w-[22%] text-left text-green-600 dark:text-green-400"
+                >22% Earned</span
+              >
+              <span
+                class="w-[3%] text-center text-red-500 opacity-0 group-hover:opacity-100 transition-opacity"
+              ></span>
+              <span
+                class="w-[75%] text-center text-amber-600 dark:text-amber-400"
+                >3% Lost • 75% Pending</span
+              >
             </div>
           </div>
 
@@ -209,14 +395,28 @@ const projects = [
               <span class="font-medium text-gray-800 dark:text-gray-200"
                 >Cybersecurity</span
               >
-              <span class="text-xs text-gray-500 dark:text-gray-400">
-                34% Locked In (84% CW1) • <span class="italic text-blue-500"
-                  >60% Pending</span
-                >
-              </span>
             </div>
-            <div class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700">
-              <div class="h-2 rounded bg-green-500 w-[34%]"></div>
+            <div
+              class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700 flex overflow-hidden"
+            >
+              <div class="h-full bg-green-500 w-[34%]"></div>
+              <div class="h-full bg-red-500 w-[6%]"></div>
+              <div
+                class="h-full w-[60%] animate-pulse bg-[linear-gradient(45deg,#eab308_25%,#1e293b_25%,#1e293b_50%,#eab308_50%,#eab308_75%,#1e293b_75%,#1e293b)] bg-[length:15px_15px]"
+              >
+              </div>
+            </div>
+            <div class="flex w-full text-[10px] font-semibold mt-1 select-none">
+              <span class="w-[34%] text-left text-green-600 dark:text-green-400"
+                >34% Earned</span
+              >
+              <span class="w-[6%] text-center text-red-500 dark:text-red-400"
+                >6% Lost</span
+              >
+              <span
+                class="w-[60%] text-center text-amber-600 dark:text-amber-400"
+                >60% Pending</span
+              >
             </div>
           </div>
 
@@ -225,12 +425,20 @@ const projects = [
               <span class="font-medium text-gray-800 dark:text-gray-200"
                 >HCI 1</span
               >
-              <span class="text-xs text-gray-500 dark:text-gray-400"
-                >75% Locked In (100% CW Module)</span
-              >
             </div>
-            <div class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700">
-              <div class="h-2 rounded bg-blue-500 w-[75%]"></div>
+            <div
+              class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700 flex overflow-hidden"
+            >
+              <div class="h-full bg-green-500 w-[75%]"></div>
+              <div class="h-full bg-red-500 w-[25%]"></div>
+            </div>
+            <div class="flex w-full text-[10px] font-semibold mt-1 select-none">
+              <span class="w-[75%] text-left text-green-600 dark:text-green-400"
+                >75% Earned</span
+              >
+              <span class="w-[25%] text-right text-red-500 dark:text-red-400"
+                >25% Lost</span
+              >
             </div>
           </div>
 
@@ -239,14 +447,29 @@ const projects = [
               <span class="font-medium text-gray-800 dark:text-gray-200"
                 >Software Engineering</span
               >
-              <span class="text-xs text-gray-500 dark:text-gray-400">
-                53% Locked In (71% CW Avg) • <span class="italic text-amber-500"
-                  >25% Pending</span
-                >
-              </span>
             </div>
-            <div class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700">
-              <div class="h-2 rounded bg-yellow-500 w-[53%]"></div>
+            <div
+              class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700 flex overflow-hidden"
+            >
+              <div class="h-full bg-yellow-500 w-[53%]"></div>
+              <div class="h-full bg-red-500 w-[22%]"></div>
+              <div
+                class="h-full w-[25%] animate-pulse bg-[linear-gradient(45deg,#eab308_25%,#1e293b_25%,#1e293b_50%,#eab308_50%,#eab308_75%,#1e293b_75%,#1e293b)] bg-[length:15px_15px]"
+              >
+              </div>
+            </div>
+            <div class="flex w-full text-[10px] font-semibold mt-1 select-none">
+              <span
+                class="w-[53%] text-left text-yellow-600 dark:text-yellow-400"
+                >53% Earned</span
+              >
+              <span class="w-[22%] text-center text-red-500 dark:text-red-400"
+                >22% Lost</span
+              >
+              <span
+                class="w-[25%] text-right text-amber-600 dark:text-amber-400"
+                >25% Pending</span
+              >
             </div>
           </div>
 
@@ -255,14 +478,21 @@ const projects = [
               <span class="font-medium text-gray-800 dark:text-gray-200"
                 >Advanced Programming</span
               >
-              <span
-                class="text-xs font-semibold text-red-600 dark:text-red-400"
-              >
-                38% Locked In (100% Exam Final)
-              </span>
             </div>
-            <div class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700">
-              <div class="h-2 rounded bg-red-500 w-[38%]"></div>
+            <div
+              class="w-full h-2 rounded bg-gray-200 dark:bg-gray-700 flex overflow-hidden"
+            >
+              <div class="h-full bg-yellow-500 w-[38%]"></div>
+              <div class="h-full bg-red-500 w-[62%]"></div>
+            </div>
+            <div class="flex w-full text-[10px] font-semibold mt-1 select-none">
+              <span
+                class="w-[38%] text-left text-yellow-600 dark:text-yellow-400"
+                >38% Earned</span
+              >
+              <span class="w-[62%] text-right text-red-500 dark:text-red-400"
+                >62% Lost</span
+              >
             </div>
           </div>
         </div>
@@ -381,7 +611,7 @@ const projects = [
 
   <section
     id="skills"
-    class="w-[calc(100%-40px)] max-w-none mx-auto my-10 px-7 py-8 bg-white/70 dark:bg-slate-800/65 backdrop-blur-[18px] rounded-2xl border border-white/35 dark:border-white/8 shadow-lg relative z-10"
+    class="w-[calc(100%-40px)] max-w-none mx-auto my-4 px-7 py-8 bg-white/70 dark:bg-slate-800/65 backdrop-blur-[18px] rounded-2xl border border-white/35 dark:border-white/8 shadow-lg relative z-10"
   >
     <h2
       class="text-3xl font-bold tracking-tight border-b-2 border-gray-200 dark:border-gray-700 pb-2 mb-8"
@@ -431,7 +661,7 @@ const projects = [
 
   <section
     id="contact"
-    class="w-[calc(100%-40px)] max-w-none mx-auto my-10 px-7 py-8 bg-white/70 dark:bg-slate-800/65 backdrop-blur-[18px] rounded-2xl border border-white/35 dark:border-white/8 shadow-lg relative z-10"
+    class="w-[calc(100%-40px)] max-w-none mx-auto my-4 px-7 py-8 bg-white/70 dark:bg-slate-800/65 backdrop-blur-[18px] rounded-2xl border border-white/35 dark:border-white/8 shadow-lg relative z-10"
   >
     <h2
       class="text-3xl font-bold tracking-tight border-b-2 border-gray-200 dark:border-gray-700 pb-2 mb-8"
@@ -455,7 +685,7 @@ const projects = [
 
   <section
     id="projects"
-    class="w-[calc(100%-40px)] max-w-none mx-auto my-10 px-7 py-8 bg-white/70 dark:bg-slate-800/65 backdrop-blur-[18px] rounded-2xl border border-white/35 dark:border-white/8 shadow-lg relative z-10 overflow-x-hidden p-1"
+    class="w-[calc(100%-40px)] max-w-none mx-auto my-4 px-7 py-8 bg-white/70 dark:bg-slate-800/65 backdrop-blur-[18px] rounded-2xl border border-white/35 dark:border-white/8 shadow-lg relative z-10 overflow-x-hidden p-1"
   >
     <h2
       class="text-3xl font-bold tracking-tight border-b-2 border-gray-200 dark:border-gray-700 pb-2 mb-8"
@@ -556,7 +786,11 @@ const projects = [
   <footer
     class="text-center py-8 px-5 mt-16 bg-white/85 dark:bg-slate-800/85 border-t border-gray-200 dark:border-gray-700 text-gray-600 dark:text-gray-400 backdrop-blur-[10px]"
   >
-    <p>© 2026 Sam Popham</p>
+    <p>© 2026 Sam Popham. All rights reserved.</p>
+    <p class="text-[11px] opacity-70 mt-1 max-w-md mx-auto">
+      This website serves as an academic and professional portfolio. Project
+      source code shared is for evaluation purposes only.
+    </p>
   </footer>
 
   <script>
